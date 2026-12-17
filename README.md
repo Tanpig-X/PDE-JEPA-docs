@@ -1,8 +1,8 @@
 # PDE-JEPA project website
 
-Website source and assets for [PDE-JEPA](https://github.com/Tanpig-X/PDE-JEPA).
+Website source and assets for [PDE-JEPA](https://github.com/Tanpig-X/PDEJEPA).
 
-The published website remains at **https://tanpig-x.github.io/PDE-JEPA/**.
+The project website is available at **https://tanpig-x.github.io/PDEJEPA/**.
 This repository is included as the `docs` submodule of the main repository;
 GitHub Pages publishes it from that repository's `main` branch and `/docs` folder.
 
